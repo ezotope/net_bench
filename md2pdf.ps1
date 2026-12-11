@@ -1,12 +1,3 @@
-# md2pdf.ps1 - convert Markdown to PDF with pandoc (Windows / PowerShell)
-#
-# Usage:
-#   .\md2pdf.ps1 notes.md                 -> notes.pdf
-#   .\md2pdf.ps1 notes.md -Output out.pdf
-#   .\md2pdf.ps1 C:\path\to\folder        -> every .md in the folder becomes a PDF
-#
-# Requirements: pandoc and MiKTeX (xelatex)
-
 param(
     [Parameter(Mandatory = $true, Position = 0)][string]$Path,
     [string]$Output,
