@@ -1,0 +1,8 @@
+# Настройки сетевого теста. Режим и IP-адреса задаются в командной строке.
+payload_size=2048
+warmup_iters=500
+iters=20000
+timeout_ms=50
+core_id=0
+write_csv=true
+csv_file=cycles_2pc.csv
